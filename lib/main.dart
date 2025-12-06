@@ -424,8 +424,8 @@ class SecondPage extends StatelessWidget {
                       mainAxisSpacing: 2,
                       childAspectRatio: 0.75,
                       children: [
-                        _buildVideoThumbnail("https://i.pinimg.com/736x/1e/c9/00/1ec900ff67bd7ec4c298c6bd5ca31eb2.jpg"),
-                        _buildVideoThumbnail("https://i.pinimg.com/736x/c0/91/32/c091327ddb7f6cf271eaa916c8a46b4e.jpg"),
+                        _buildVideoThumbnail("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSva80qn921XF6JDyEMAvAcAibZTDL4nIuOdA&s"),
+                        _buildVideoThumbnail("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2qEXAA88Urgezyqg-TVpi-XYoPC8cGkZHDw&s"),
                       ],
                     ),
                   ],
